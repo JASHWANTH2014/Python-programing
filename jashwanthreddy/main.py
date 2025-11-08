@@ -1,0 +1,2 @@
+print("Best friend")
+
